@@ -1,8 +1,8 @@
 # Deny Everything: The Cat on the Keyboard
 
 [![make.fun bounty](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
-[![rank](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/rank.svg?repo=xieerbtanm-ship-it/cat-keyboard-deny-everything)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
-[![reward](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/reward.svg?repo=xieerbtanm-ship-it/cat-keyboard-deny-everything)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
+[![rank](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/xieerbtanm-ship-it/cat-keyboard-deny-everything/rank.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/leaderboard)
+[![reward](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/xieerbtanm-ship-it/cat-keyboard-deny-everything/reward.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
 
 A cat, caught mid-crime sitting on a computer keyboard. One paw is raised
 in a "wasn't me!" gesture, wide innocent eyes locked on the viewer — while
